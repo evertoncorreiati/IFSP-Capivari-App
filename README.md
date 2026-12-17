@@ -2,7 +2,7 @@
 
 **Kotlin · Jetpack Compose · Android · PHP · MySQL**
 
-Portfólio de aplicativos Android nativos desenvolvidos no curso **Desenvolvedor Android 2026** do **Instituto Federal de São Paulo – Campus Capivari**. Os dois projetos foram avaliados com **nota máxima (100/100)**.
+Portfólio de aplicativos Android nativos desenvolvidos no curso **Desenvolvedor Android 2026** do **Instituto Federal de São Paulo – Campus Capivari**. 
 
 ---
 
